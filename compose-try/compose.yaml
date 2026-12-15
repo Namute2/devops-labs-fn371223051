@@ -1,0 +1,5 @@
+   services:
+     web:                      # the service name
+       image: nginx:1.27-alpine
+       ports:
+         - "8080:80"           # the same as -p 8080:80
